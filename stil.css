@@ -1,11 +1,46 @@
-@font-face{font-family:Jost;src:url(font/jost.woff2) format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:Familjen;src:url(font/familjen.woff2) format("woff2");font-weight:400 700;font-display:swap}
+:root{--kant:clamp(1rem,4vw,4rem);--luft:clamp(1rem,2.4vw,2.25rem)}
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
-body{margin:0;min-height:100vh;min-height:100svh;display:grid;align-items:center;padding:2rem clamp(1.75rem,14vw,16rem);background:#fff;color:#111;font:400 clamp(1.125rem,1.05rem + .3vw,1.375rem)/1.5 Jost,Futura,"Century Gothic",sans-serif}
-h1,p{margin:0}
-h1{font-weight:500;font-size:clamp(2.6rem,1.9rem + 3vw,4.75rem);line-height:1;letter-spacing:-.02em;white-space:nowrap;margin-bottom:.55em}
-h1 b{font-weight:500;color:#ff5a0a}
-.tilbud{color:#666}
-a{color:inherit;text-underline-offset:.25em}
-a:hover{color:#111}
-:focus-visible{outline:2px solid #111;outline-offset:4px}
+body{margin:0;padding:0 var(--kant);background:#fff;color:#111;font:400 1.125rem/1.45 Familjen,"Helvetica Neue",Arial,sans-serif}
+h1,p,figure,dl,dd{margin:0}
+a{color:inherit}
+img{display:block;width:100%;height:auto}
+:focus-visible{outline:3px solid #111;outline-offset:3px}
+
+header{display:flex;justify-content:space-between;align-items:baseline;gap:1rem;padding:1.5rem 0}
+.navn{font-weight:700;font-size:1.375rem;letter-spacing:-.02em;text-decoration:none}
+nav{display:flex;gap:1.5rem}
+nav a{text-decoration:none;padding:.25rem 0}
+nav a:hover,nav [aria-current]{text-decoration:underline;text-decoration-color:#ff5a0a;text-decoration-thickness:3px;text-underline-offset:.35em}
+
+h1{font-weight:500;font-size:clamp(2.35rem,1.2rem + 3.9vw,4.75rem);line-height:1.02;letter-spacing:-.035em;text-wrap:balance}
+.intro{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:1.5rem var(--luft);align-items:end;padding:clamp(2.5rem,6vw,5.5rem) 0 clamp(2rem,4vw,3.5rem)}
+.intro h1{max-width:11.5em}
+.intro p{margin-bottom:1.1rem;font-size:1.25rem}
+.knapp{display:inline-block;background:#111;color:#fff;text-decoration:none;font-weight:500;line-height:1.2;padding:.8em 1.35em}
+.knapp:hover{background:#ff5a0a;color:#111}
+
+figcaption{padding:.7rem 0 0;font-weight:500}
+figcaption span{color:#666;font-weight:400;margin-left:.5em}
+.kolonner{display:grid;grid-template-columns:1fr 1fr;gap:var(--luft);margin-top:clamp(1.75rem,3.5vw,3rem)}
+.kolonner>div{display:grid;gap:clamp(1.75rem,3.5vw,3rem);align-content:start}
+.note{color:#666;font-size:1rem}
+#arbeider .note{margin-top:2rem}
+footer{display:flex;justify-content:space-between;align-items:center;gap:1rem;margin-top:clamp(3rem,6vw,5rem);padding:1.5rem 0 2rem;font-weight:700}
+
+.kontakt{display:grid;grid-template-columns:1fr 1fr;gap:var(--luft);align-items:stretch;padding-bottom:var(--kant)}
+.kontakt>div{display:flex;flex-direction:column;padding:clamp(1.5rem,6vw,5.5rem) 0 0}
+.kontakt h1+p{margin-top:1.25rem;font-size:1.25rem;max-width:24em}
+.kontakt>img{height:calc(100svh - 5.2rem - var(--kant));min-height:26rem;object-fit:cover;object-position:50% 60%}
+dl{margin-top:auto;padding-top:3rem;display:grid;gap:1.1rem}
+dt{color:#666;font-size:1rem}
+dd{font-size:clamp(1.35rem,1.1rem + 1vw,1.9rem);line-height:1.2;letter-spacing:-.015em;overflow-wrap:anywhere}
+.kontakt .note{margin-top:1.5rem}
+
+@media(max-width:700px){
+  .intro,.kolonner,.kontakt{grid-template-columns:minmax(0,1fr)}
+  .kontakt>img{height:auto;min-height:0;aspect-ratio:1;margin-top:1rem}
+  dl{padding-top:2rem}
+}
+@media(min-width:701px) and (max-width:1100px){.kontakt>img{height:auto;min-height:0;aspect-ratio:72/88;align-self:start}}

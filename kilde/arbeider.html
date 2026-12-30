@@ -1,0 +1,108 @@
+<!doctype html><html lang="nb"><meta charset="utf-8"><title>Prøvearbeider</title>
+<style>
+@font-face{font-family:J;src:url(font/jost.woff2);font-weight:100 900}
+@font-face{font-family:N;src:url(font/newsreader.woff2);font-weight:200 800}
+@font-face{font-family:B;src:url(font/bricolage.woff2);font-weight:200 800}
+*{box-sizing:border-box;margin:0}body{width:1440px}
+.a{position:relative;overflow:hidden;margin-bottom:20px}
+canvas{display:block}
+.korn::after{content:"";position:absolute;inset:0;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='400'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2'/%3E%3CfeColorMatrix values='0 0 0 0 .5 0 0 0 0 .5 0 0 0 0 .5 0 0 0 .9 0'/%3E%3C/filter%3E%3Crect width='400' height='400' filter='url(%23n)'/%3E%3C/svg%3E");mix-blend-mode:overlay;opacity:.35;pointer-events:none}
+#ferge{width:1440px;height:720px}
+.flate{background:linear-gradient(160deg,#e4e4e4,#c9c9c9)}
+#jazz,#bok{width:720px;height:880px;display:grid;place-items:center}
+.pl{position:relative;width:490px;height:690px;background:#ff5a0a;box-shadow:0 2px 3px #0003,0 14px 24px #0002,0 40px 60px #0003}
+.pl p{position:absolute;font-family:J;color:#111}
+.bk{position:relative;width:450px;height:630px;border-radius:3px 7px 7px 3px;background:#ff5a0a;box-shadow:6px 5px 0 -1px #f4f4f4,8px 7px 1px -1px #999,10px 14px 18px #0004,26px 44px 60px #0004}
+.bk::before{content:"";position:absolute;inset:0;border-radius:inherit;background:linear-gradient(90deg,#0003 0,#fff3 1.2%,#0000 3%,#0003 4.6%,#fff2 5.8%,#0000 8%,#0000 88%,#0001);z-index:2}
+#smule{width:1440px;height:800px;background:linear-gradient(150deg,#a9a9a9,#8d8d8d)}
+#smule .k{position:absolute;box-shadow:0 1px 2px #0005,0 8px 14px #0003,0 22px 40px #0004}
+.sm{font-family:B;font-weight:800;letter-spacing:-.055em;line-height:.8}
+#regn{width:1440px;height:720px;background:#dcdcdc}
+#regn h2{position:absolute;left:100px;top:120px;width:720px;font:500 84px/1 N;letter-spacing:-.03em;color:#111}
+#regn p{position:absolute;left:104px;bottom:92px;font:500 25px/1.3 N;color:#111}
+</style>
+<div class="a korn" id="ferge"><canvas width="2880" height="1440" style="width:1440px;height:720px"></canvas></div>
+
+<div class="a flate" id="jazz"><div class="pl korn"><svg id="plate" width="490" height="690" style="position:absolute;inset:0"></svg>
+<p style="left:30px;top:22px;font-weight:600;font-size:66px;line-height:.9;letter-spacing:-.035em">Høstjazz</p>
+<p style="left:33px;bottom:28px;font-weight:500;font-size:19px;line-height:1.25">Kulturhuset<br>Fredag 14. oktober</p>
+<p style="right:32px;bottom:28px;font-weight:500;font-size:19px;line-height:1.25;text-align:right">Dørene åpner<br>19.00</p></div></div>
+
+<div class="a flate" id="bok"><div class="bk korn">
+<svg viewBox="0 0 450 630" width="450" height="630" style="position:absolute;inset:0"><g transform="translate(38 212) scale(.66)">
+<path d="M236 372v148M296 366v154" stroke="#111" stroke-width="9" fill="none"/>
+<path fill="#fff" d="M350 92c36-34 100-18 112 34 8 38-14 72-20 112-14 92-92 146-192 142-70-4-130-30-200-28 60-32 110-72 160-112 60-46 122-50 132-90-6-22-6-42 8-58Z"/>
+<path fill="#b4b4b4" d="M330 232c-62-12-140 38-200 86-40 22-90 32-120 54 80 10 190-10 260-42 50-24 75-58 60-98Z"/>
+<path fill="none" stroke="#8f8f8f" stroke-width="3" d="M312 262c-50 6-96 34-142 66M306 290c-40 8-76 26-112 48"/>
+<path fill="#111" d="M130 318c-40 22-90 32-120 54 60 6 120 0 172-14-30-8-46-22-52-40Z"/>
+<path fill="#111" d="M461 114c32-2 64 10 78 28-4 16-14 18-24 12-18-4-36-4-51-4 2-12 1-24-3-36Z"/>
+<circle cx="420" cy="122" r="8.500" fill="#111"/><path d="m401 101 34 9" stroke="#111" stroke-width="6" stroke-linecap="round"/></g>
+<path d="M0 555h450v75H0Z" fill="#111"/><path d="M150 555c4-16 22-22 38-20 14-12 46-10 56 4 18-4 34 4 38 16Z" fill="#111"/></svg>
+<p style="position:absolute;left:46px;top:40px;font:500 104px/.8 N;letter-spacing:-.045em">Måker</p>
+<p style="position:absolute;left:51px;top:142px;font:400 23px/1.2 N">En håndbok for deg<br>som har mistet en is</p></div></div>
+
+<div class="a korn" id="maake" style="width:720px;height:880px;background:#ff5a0a"><svg viewBox="0 0 720 880" width="720" height="880"><g transform="translate(62 200) scale(1.04)">
+<path d="M236 372v96M296 366v102" stroke="#111" stroke-width="9" fill="none"/>
+<path fill="#fff" d="M350 92c36-34 100-18 112 34 8 38-14 72-20 112-14 92-92 146-192 142-70-4-130-30-200-28 60-32 110-72 160-112 60-46 122-50 132-90-6-22-6-42 8-58Z"/>
+<path fill="#b4b4b4" d="M330 232c-62-12-140 38-200 86-40 22-90 32-120 54 80 10 190-10 260-42 50-24 75-58 60-98Z"/>
+<path fill="none" stroke="#8f8f8f" stroke-width="3" d="M312 262c-50 6-96 34-142 66M306 290c-40 8-76 26-112 48"/>
+<path fill="#111" d="M130 318c-40 22-90 32-120 54 60 6 120 0 172-14-30-8-46-22-52-40Z"/>
+<path fill="#111" d="M461 114c32-2 64 10 78 28-4 16-14 18-24 12-18-4-36-4-51-4 2-12 1-24-3-36Z"/>
+<circle cx="420" cy="122" r="8.500" fill="#111"/><path d="m401 101 34 9" stroke="#111" stroke-width="6" stroke-linecap="round"/></g><path d="M255 680h170l14 200H241Z" fill="#111"/><path d="M238 660h204v40H238Z" fill="#2c2c2c"/></svg></div>
+
+<div class="a korn" id="smule">
+<svg width="0" height="0" style="position:absolute"><symbol id="bolle" viewBox="-110 -110 220 220"><path id="spi" fill="none" stroke="currentColor" stroke-width="19" stroke-linecap="round"/></symbol></svg>
+<div class="k" style="left:120px;top:90px;width:430px;height:800px;background:linear-gradient(90deg,#e9e9e9,#fff 9%,#fff 48%,#ececec 50%,#fbfbfb 53%,#fff 90%,#e2e2e2)"><svg style="position:absolute;left:115px;top:130px;color:#ff5a0a" width="200" height="200"><use href="#bolle"/></svg><div class="sm" style="position:absolute;left:0;width:100%;text-align:center;top:385px;font-size:112px">smule</div><div style="position:absolute;inset:0 0 auto;height:34px;background:linear-gradient(#0001,#0000);border-bottom:1px solid #0002"></div></div>
+<div class="k" style="left:640px;top:120px;width:350px;height:212px;background:#111;color:#fff"><div class="sm" style="position:absolute;left:26px;bottom:36px;font-size:74px">smule</div></div>
+<div class="k" style="left:640px;top:372px;width:350px;height:212px;background:#fff"><div style="position:absolute;left:26px;top:24px;font:500 18px/1.35 B">Bakeri og kaffe<br>Åpent til det er tomt</div><svg style="position:absolute;right:22px;bottom:20px;color:#111" width="64" height="64"><use href="#bolle"/></svg></div>
+<div class="k" style="left:1075px;top:120px;width:250px;height:250px;border-radius:50%;background:#ff5a0a;color:#111;display:grid;place-items:center"><svg width="150" height="150"><use href="#bolle"/></svg></div>
+<div class="k" style="left:1075px;top:424px;width:470px;height:500px;background:#ff5a0a;color:#fff;overflow:hidden"><svg id="monster" width="470" height="500"></svg></div>
+<div class="k" style="left:640px;top:624px;width:350px;height:212px;background:#ff5a0a"><div class="sm" style="position:absolute;left:26px;top:52px;font-size:74px">smule</div></div>
+</div>
+
+<div class="a korn" id="regn"><svg id="drapper" width="1440" height="720" style="position:absolute;inset:0"></svg>
+<svg width="1440" height="720" style="position:absolute;inset:0"><g transform="translate(1035 330) rotate(-14)">
+<path d="M0-228v470c0 62-84 62-84 6" fill="none" stroke="#111" stroke-width="13" stroke-linecap="round"/><path d="M0 170v72c0 62-84 62-84 6" fill="none" stroke="#ff5a0a" stroke-width="22" stroke-linecap="round"/>
+<path d="M-300 20C-290-120-160-205 0-205S290-120 300 20C268-14 226-14 200 20 170-18 128-18 100 20 70-18 30-18 0 20-30-18-70-18-100 20-128-18-170-18-200 20-226-14-268-14-300 20Z" fill="#111"/>
+<path d="M0-205C-60-150-96-70-100 20-128-18-170-18-200 20-190-90-110-180 0-205Z" fill="#2c2c2c"/><path d="M0-205C60-150 96-70 100 20 70-18 30-18 0 20Z" fill="#2c2c2c"/><path d="M0-205C110-180 190-90 200 20 226-14 268-14 300 20 290-120 160-205 0-205Z" fill="#232323"/></g></svg>
+<h2>Fordi værmeldingen<br>er en optimist.</h2><p>Paraplyer fra Regnbyen</p></div>
+<script>
+const rnd=s=>()=>(s=s*16807%2147483647)/2147483647, NS='http://www.w3.org/2000/svg';
+const add=(p,n,a)=>{const e=document.createElementNS(NS,n);for(const k in a)e.setAttribute(k,a[k]);p.append(e);return e};
+{ // Bollen og mønsteret
+ let d='';for(let t=0;t<=1;t+=.004){const a=t*Math.PI*2*2.75,r=8+t*88;d+=(d?'L':'M')+(r*Math.cos(a)).toFixed(1)+' '+(r*Math.sin(a)).toFixed(1)}
+ document.querySelector('#spi').setAttribute('d',d);
+ const m=document.querySelector('#monster');for(let j=0;j<6;j++)for(let i=0;i<6;i++){const u=add(m,'use',{href:'#bolle',width:78,height:78,x:-22+i*98+(j%2?49:0),y:-20+j*92})}}
+{ // Platen, delt i strimler
+ const s=document.querySelector('#plate'),off=[0,64,-46,88,-22],w=430/5;
+ off.forEach((o,k)=>{const x=30+k*w,c=add(s,'clipPath',{id:'k'+k});add(c,'rect',{x,y:112,width:w+.6,height:480});
+  const g=add(s,'g',{'clip-path':`url(#k${k})`});add(g,'circle',{cx:245,cy:352+o,r:215,fill:'#111'});
+  for(let r=202;r>82;r-=12)add(g,'circle',{cx:245,cy:352+o,r,fill:'none',stroke:r%36===22?'#fff':'#8c8c8c','stroke-width':r%36===22?3:1.6});
+  add(g,'circle',{cx:245,cy:352+o,r:74,fill:'#fff'});add(g,'circle',{cx:245,cy:352+o,r:9,fill:'#ff5a0a'})})}
+{ // Regnet
+ const s=document.querySelector('#drapper'),r=rnd(5);for(let i=0;i<230;i++){const x=r()*1560,y=r()*760-30,l=16+r()*34;if(x<760&&y>90&&y<660)continue;if(Math.abs(x-1040-(y-330)*.2)<260&&y>300)continue;add(s,'path',{d:`M${x} ${y}l${-l*.25} ${l}`,stroke:'#8a8a8a','stroke-width':3,'stroke-linecap':'round'})}}
+{ // Siste ferge
+ const c=document.querySelector('#ferge canvas'),x=c.getContext('2d');x.scale(2,2);const W=1440,H=720,V=470;
+ let g=x.createLinearGradient(0,0,0,V);g.addColorStop(0,'#f04c00');g.addColorStop(.6,'#ff6a1c');g.addColorStop(1,'#ffa266');x.fillStyle=g;x.fillRect(0,0,W,V);
+ x.fillStyle='#fff';x.beginPath();x.arc(930,330,82,0,7);x.fill();
+ const rygg=(seed,base,amp,farge,topp,skarp)=>{const r=rnd(seed),n=1025;let a=new Float32Array(n);a[0]=r();a[n-1]=r();
+  for(let s=n-1,k=.55;s>1;s/=2,k*=skarp)for(let i=s/2;i<n;i+=s)a[i]=(a[i-s/2]+a[i+s/2])/2+(r()-.5)*k;
+  const y=i=>base-amp*a[i]*topp(i/(n-1));x.beginPath();x.moveTo(0,V+2);for(let i=0;i<n;i++)x.lineTo(i*W/(n-1),y(i));x.lineTo(W,V+2);x.fillStyle=farge;x.fill();
+  return y};
+ rygg(77,V,210,'#e9854f',t=>.75+.5*Math.sin(t*5+1),.5);
+ rygg(1234,V,230,'#a8755b',t=>.15+1.05*Math.pow(Math.abs(t-.64),.8)*1.5,.5);
+ rygg(4321,V,300,'#5b4e49',t=>Math.max(.04,1.25-t*2.3)+Math.max(0,(t-.8)*3.4),.52);
+ rygg(999,V,300,'#1b1b1b',t=>Math.max(0,.95-t*3.4)+Math.max(0,(t-.9)*5),.54);
+ g=x.createLinearGradient(0,V,0,H);g.addColorStop(0,'#ff9a5c');g.addColorStop(.35,'#ef5a12');g.addColorStop(1,'#1b1b1b');x.fillStyle=g;x.fillRect(0,V,W,H-V);
+ const r=rnd(42);
+ for(let y=V+3;y<H;y+=5){const d=(y-V)/(H-V),b=(82+d*40)*(.35+r()*.8);x.fillStyle=`rgba(255,255,255,${.95-d*.75})`;x.fillRect(930-b/2+(r()-.5)*26*(1+d),y,b*(1-d*.35),2.6);
+  for(let i=0;i<9;i++){const xx=r()*W;x.fillStyle=xx<430||xx>1330?'rgba(20,20,20,.5)':`rgba(27,27,27,${.05+d*.3})`;x.fillRect(xx,y,30+r()*150*(1+d),2.2)}}
+ // Ferga
+ x.save();x.translate(585,V+16);x.fillStyle='#111';x.beginPath();x.moveTo(-104,-22);x.lineTo(112,-22);x.lineTo(98,0);x.lineTo(-92,0);x.fill();
+ x.fillStyle='#fff';x.fillRect(-84,-43,170,21);x.fillRect(-48,-60,98,17);x.fillStyle='#111';x.fillRect(-14,-73,34,13);x.fillRect(-34,-80,11,20);x.fillRect(4,-94,2,21);
+ x.fillStyle='#ff5a0a';x.fillRect(-34,-80,11,6);x.fillStyle='#111';for(let i=0;i<14;i++)x.fillRect(-76+i*11.6,-37,6.500,7);for(let i=0;i<8;i++)x.fillRect(-42+i*11.6,-55,6.500,6);
+ x.fillStyle='rgba(255,255,255,.85)';x.fillRect(-190,1,300,2.4);x.fillRect(-270,7,190,2);x.fillStyle='rgba(17,17,17,.6)';for(let i=0;i<9;i++)x.fillRect(-88+r()*30,5+i*5,150-i*8+r()*30,2.6);x.restore();
+ x.strokeStyle='#111';x.lineWidth=2.4;x.lineCap='round';for(const[a,b,s]of[[690,250,1],[735,228,.7],[660,215,.6]]){x.beginPath();x.moveTo(a-15*s,b-4*s);x.quadraticCurveTo(a-6*s,b-9*s,a,b);x.quadraticCurveTo(a+7*s,b-9*s,a+16*s,b-5*s);x.stroke()}
+}
+document.fonts.ready.then(()=>document.body.dataset.klar=1);
+</script></html>

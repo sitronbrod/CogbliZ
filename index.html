@@ -4,24 +4,64 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>C og bli Z – byens minste reklamebyrå</title>
-<meta name="description" content="Byens minste reklamebyrå. Design, illustrasjon og tekst.">
-<meta property="og:title" content="C og bli Z">
-<meta property="og:description" content="Byens minste reklamebyrå. Design, illustrasjon og tekst.">
+<meta name="description" content="Byens minste reklamebyrå er én person. Design, illustrasjon og tekst.">
+<meta property="og:title" content="C og bli Z – byens minste reklamebyrå">
+<meta property="og:description" content="Byens minste reklamebyrå er én person. Design, illustrasjon og tekst.">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="nb_NO">
 <meta property="og:url" content="https://sitronbrod.github.io/CogbliZ/">
 <meta property="og:image" content="https://sitronbrod.github.io/CogbliZ/deling.png">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#ffffff">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
-<link rel="preload" href="font/jost.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="font/familjen.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="stil.css">
 </head>
 <body>
+<header>
+  <a class="navn" href="./">C og bli Z</a>
+  <nav aria-label="Hovedmeny"><a href="./#arbeider">Arbeider</a><a href="kontakt.html">Kontakt</a></nav>
+</header>
+
 <main>
-  <h1>C og bli <b>Z</b></h1>
-  <p>Byens minste reklamebyrå</p>
-  <p class="tilbud">Design, illustrasjon og tekst</p>
+  <div class="intro">
+    <h1>Byens minste reklamebyrå er én person.</h1>
+    <div>
+      <p>Jeg lager design, illustrasjon og tekst.</p>
+      <a class="knapp" href="kontakt.html">Ta kontakt</a>
+    </div>
+  </div>
+
+  <section id="arbeider" aria-label="Arbeider">
+    <figure>
+      <img src="bilder/ferge-liten.webp" srcset="bilder/ferge-liten.webp 1200w, bilder/ferge.webp 2400w" sizes="92vw" width="1440" height="720" alt="En hvit ferge på vei over en oransje fjord i solnedgang.">
+      <figcaption>Siste ferge <span>Illustrasjon</span></figcaption>
+    </figure>
+    <div class="kolonner">
+    <div>
+    <figure>
+      <img src="bilder/jazz-liten.webp" srcset="bilder/jazz-liten.webp 600w, bilder/jazz.webp 1200w" sizes="(max-width: 700px) 92vw, 46vw" width="720" height="880" alt="Oransje konsertplakat med en vinylplate delt i fem forskjøvne strimler." loading="lazy">
+      <figcaption>Høstjazz <span>Plakat</span></figcaption>
+    </figure>
+    <figure>
+      <img src="bilder/regn-liten.webp" srcset="bilder/regn-liten.webp 1200w, bilder/regn.webp 2400w" sizes="(max-width: 700px) 92vw, 46vw" width="1440" height="720" alt="Annonse med en svart paraply i regn. Teksten er: Fordi værmeldingen er en optimist." loading="lazy">
+      <figcaption>Regnbyen <span>Tekst og illustrasjon</span></figcaption>
+    </figure>
+    </div>
+    <div>
+    <figure>
+      <img src="bilder/smule-liten.webp" srcset="bilder/smule-liten.webp 1200w, bilder/smule.webp 2400w" sizes="(max-width: 700px) 92vw, 46vw" width="1440" height="800" alt="Pose, visittkort og klistremerke for et bakeri, med en kanelbolle som merke." loading="lazy">
+      <figcaption>Smule <span>Logo og profil</span></figcaption>
+    </figure>
+    <figure>
+      <img src="bilder/bok-liten.webp" srcset="bilder/bok-liten.webp 600w, bilder/bok.webp 1200w" sizes="(max-width: 700px) 92vw, 46vw" width="720" height="880" alt="Oransje bok med en sur måke. Undertittelen er: En håndbok for deg som har mistet en is." loading="lazy">
+      <figcaption>Måker <span>Bokomslag</span></figcaption>
+    </figure>
+    </div>
+    </div>
+    <p class="note">Prøvearbeider. Kundene er oppdiktet.</p>
+  </section>
 </main>
+
+<footer><span>C og bli Z</span><a class="knapp" href="kontakt.html">Ta kontakt</a></footer>
 </body>
 </html>
