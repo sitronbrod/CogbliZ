@@ -1,5 +1,5 @@
 # C og bli Z
 Nettsiden til byens minste reklamebyrå: https://sitronbrod.github.io/CogbliZ/
 
-Ren HTML, CSS og JavaScript uten byggesteg. E-postadressen legges inn øverst i `side.js` (`EPOST`).
+Én rolig side i ren HTML og CSS, uten skript og byggesteg.
 Skriften er Jost, se `font/OFL.txt`.
