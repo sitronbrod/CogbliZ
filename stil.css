@@ -8,14 +8,17 @@ a{color:inherit}
 img{display:block;width:100%;height:auto}
 :focus-visible{outline:3px solid #111;outline-offset:3px}
 
-header{display:flex;justify-content:space-between;align-items:baseline;gap:1rem;padding:1.5rem 0}
+header{height:4.5rem;display:flex;justify-content:space-between;align-items:center;gap:1rem}
 .navn{font-weight:700;font-size:1.375rem;letter-spacing:-.02em;text-decoration:none}
 nav{display:flex;gap:1.5rem}
 nav a{text-decoration:none;padding:.25rem 0}
 nav a:hover,nav [aria-current]{text-decoration:underline;text-decoration-color:#ff5a0a;text-decoration-thickness:3px;text-underline-offset:.35em}
 
 h1{font-weight:500;font-size:clamp(2.35rem,1.2rem + 3.9vw,4.75rem);line-height:1.02;letter-spacing:-.035em;text-wrap:balance}
-.intro{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:1.5rem var(--luft);align-items:end;padding:clamp(2.5rem,6vw,5.5rem) 0 clamp(2rem,4vw,3.5rem)}
+.intro{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:1.5rem var(--luft);align-items:end;padding:clamp(1rem,4.5svh,3.5rem) 0 clamp(1.25rem,4svh,2.5rem)}
+.forst{display:flex;flex-direction:column;height:calc(100svh - 4.5rem);min-height:34rem;max-height:64rem}
+.ferge{flex:1;min-height:0;display:flex;flex-direction:column;padding-bottom:1rem}
+.ferge img{flex:1;min-height:0;object-fit:cover;object-position:50% 62%}
 .intro h1{max-width:11.5em}
 .intro p{margin-bottom:1.1rem;font-size:1.25rem}
 .knapp{display:inline-block;background:#111;color:#fff;text-decoration:none;font-weight:500;line-height:1.2;padding:.8em 1.35em}
@@ -23,23 +26,27 @@ h1{font-weight:500;font-size:clamp(2.35rem,1.2rem + 3.9vw,4.75rem);line-height:1
 
 figcaption{padding:.7rem 0 0;font-weight:500}
 figcaption span{color:#666;font-weight:400;margin-left:.5em}
-.kolonner{display:grid;grid-template-columns:1fr 1fr;gap:var(--luft);margin-top:clamp(1.75rem,3.5vw,3rem)}
-.kolonner>div{display:grid;gap:clamp(1.75rem,3.5vw,3rem);align-content:start}
+.rutenett{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:auto 1fr;gap:clamp(1.5rem,2.4vw,2.5rem) var(--luft);padding-top:clamp(1.5rem,3vw,2.5rem)}
+.hoy{grid-row:span 2}
 .note{color:#666;font-size:1rem}
 #arbeider .note{margin-top:2rem}
 footer{display:flex;justify-content:space-between;align-items:center;gap:1rem;margin-top:clamp(3rem,6vw,5rem);padding:1.5rem 0 2rem;font-weight:700}
 
 .kontakt{display:grid;grid-template-columns:1fr 1fr;gap:var(--luft);align-items:stretch;padding-bottom:var(--kant)}
-.kontakt>div{display:flex;flex-direction:column;padding:clamp(1.5rem,6vw,5.5rem) 0 0}
+.kontakt>div{display:flex;flex-direction:column;padding:clamp(1.5rem,5svh,4rem) 0 0}
 .kontakt h1+p{margin-top:1.25rem;font-size:1.25rem;max-width:24em}
-.kontakt>img{height:calc(100svh - 5.2rem - var(--kant));min-height:26rem;object-fit:cover;object-position:50% 60%}
+.kontakt>img{height:calc(100svh - 4.5rem - var(--kant));min-height:26rem;object-fit:cover;object-position:50% 60%}
 dl{margin-top:auto;padding-top:3rem;display:grid;gap:1.1rem}
 dt{color:#666;font-size:1rem}
 dd{font-size:clamp(1.35rem,1.1rem + 1vw,1.9rem);line-height:1.2;letter-spacing:-.015em;overflow-wrap:anywhere}
 .kontakt .note{margin-top:1.5rem}
 
+@media(max-width:1000px){.rutenett{grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:none}.hoy{grid-row:auto}}
 @media(max-width:700px){
-  .intro,.kolonner,.kontakt{grid-template-columns:minmax(0,1fr)}
+  .forst{height:auto;min-height:0;max-height:none}
+  .intro{padding:2rem 0 1.75rem}
+  .ferge img{flex:none;aspect-ratio:4/3;object-position:46% 70%}
+  .intro,.rutenett,.kontakt{grid-template-columns:minmax(0,1fr)}
   .kontakt>img{height:auto;min-height:0;aspect-ratio:1;margin-top:1rem}
   dl{padding-top:2rem}
 }
