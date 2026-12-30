@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="nb">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>C og bli Z – byens minste reklamebyrå</title>
+<meta name="description" content="C og bli Z er byens minste reklamebyrå. Vi lager design, illustrasjon og tekst.">
+<meta property="og:title" content="C og bli Z">
+<meta property="og:description" content="Byens minste reklamebyrå. Design, illustrasjon og tekst.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="nb_NO">
+<meta property="og:url" content="https://sitronbrod.github.io/CogbliZ/">
+<meta property="og:image" content="https://sitronbrod.github.io/CogbliZ/deling.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#ff5a0a">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="font/jost.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="stil.css">
+<script src="side.js" defer></script>
+</head>
+<body>
+<a class="hopp" href="#innhold">Hopp til innholdet</a>
+
+<header class="topp" id="topp">
+  <svg class="oyne" aria-hidden="true"></svg>
+  <nav aria-label="Hovedmeny">
+    <a href="#tekst">Tekst</a><a href="#illustrasjon">Illustrasjon</a><a href="#design">Design</a><a href="#kontakt">Kontakt</a>
+  </nav>
+  <div class="topp-tekst">
+    <h1>C og bli Z</h1>
+    <p class="under">Byens minste reklamebyrå</p>
+    <p>Vi lager design, illustrasjon og tekst. Si navnet høyt, så skjønner du hvorfor.</p>
+    <a class="knapp" href="#plakaten">Se hva vi gjør</a>
+  </div>
+</header>
+
+<main id="innhold">
+
+<section class="by" aria-labelledby="by-h">
+  <div class="by-tekst">
+    <h2 id="by-h">Vi er små. Skiltet trenger ikke være det.</h2>
+    <p>Et av husene her er mye mindre enn de andre. Finner du det?</p>
+    <button class="knapp" type="button" id="skiltknapp">Sett opp skilt</button>
+  </div>
+  <svg class="bybilde" viewBox="0 0 1600 700" preserveAspectRatio="xMidYMax slice" role="img" aria-label="En grå by med høye blokker. Midt i står et bitte lite hus."></svg>
+</section>
+
+<section class="plakatdel" id="plakaten" aria-labelledby="pl-h">
+  <div class="plakat t i d" id="plakat" role="img" aria-label="">
+    <p class="pt lang">Undertegnede tilbyr reparasjon av sykler av ulike typer og merker. Ved interesse bes det om at det tas kontakt.</p>
+    <p class="pt kort">Sykkelen din savner deg.</p>
+    <svg class="sykkel" viewBox="0 0 600 380" aria-hidden="true">
+      <g class="hjul"><circle cx="140" cy="250" r="96"/><path d="M140 154v192M44 250h192M72 182l136 136M208 182L72 318"/></g>
+      <g class="hjul flat"><path d="M364 262a96 96 0 1 1 182 26c-6 24 16 44 34 56H340c20-14 32-46 24-82Z"/><path d="M456 158v186M362 250h188M390 184l128 134M524 184L384 326"/></g>
+      <path class="ramme" d="M140 250 214 118h176L290 250H140m150 0L206 92m184 26 66 132M390 118l-16-50"/>
+      <path class="styre" d="M374 68c30-18 62-8 64 18 1 16-12 24-26 20M168 92h74"/>
+      <circle class="krank" cx="290" cy="250" r="20"/>
+      <path class="tare" d="M424 128c14 20 20 30 20 40a20 20 0 0 1-40 0c0-10 6-20 20-40Z"/>
+    </svg>
+    <p class="fot">Åse fikser den.</p>
+  </div>
+  <div class="plakat-tekst">
+    <h2 id="pl-h">Skru av én ting, og se hva som forsvinner</h2>
+    <p>En plakat trenger som regel alle tre. Prøv selv på Åses sykkelverksted, som vi har diktet opp.</p>
+    <div class="brytere" role="group" aria-label="Deler av plakaten">
+      <button type="button" role="switch" aria-checked="true" data-del="t">Tekst</button>
+      <button type="button" role="switch" aria-checked="true" data-del="i">Illustrasjon</button>
+      <button type="button" role="switch" aria-checked="true" data-del="d">Design</button>
+    </div>
+    <p class="status" id="plakatstatus" aria-live="polite"></p>
+  </div>
+</section>
+
+<section class="tekstdel" id="tekst" aria-labelledby="te-h">
+  <h2 id="te-h">Tekst er mest å stryke</h2>
+  <p class="setning" id="setning"></p>
+  <div class="stryk">
+    <label for="stryk">Dra for å stryke ord</label>
+    <input type="range" id="stryk" min="0" value="7">
+    <output for="stryk" id="ordtall"></output>
+  </div>
+</section>
+
+<section class="illdel" id="illustrasjon" data-stil="flate" aria-labelledby="il-h">
+  <svg width="0" height="0" class="lager" aria-hidden="true">
+    <defs>
+      <pattern id="prikkS" width="11" height="11" patternUnits="userSpaceOnUse" patternTransform="rotate(30)"><circle cx="5.5" cy="5.5" r="4.6" fill="#fff"/></pattern>
+      <pattern id="prikkM" width="11" height="11" patternUnits="userSpaceOnUse" patternTransform="rotate(30)"><rect width="11" height="11" fill="#111"/><circle cx="5.5" cy="5.5" r="2.6" fill="#fff"/></pattern>
+      <symbol id="maake" viewBox="-10 40 620 460">
+        <path class="bein" d="M236 372v98m-34 14 34-14 40 14M296 366v98m-34 14 34-14 40 14"/>
+        <path class="kropp" d="M350 92c36-34 100-18 112 34 8 38-14 72-20 112-14 92-92 146-192 142-70-4-130-30-200-28 60-32 110-72 160-112 60-46 122-50 132-90-6-22-6-42 8-58Z"/>
+        <path class="vinge" d="M330 232c-62-12-140 38-200 86-40 22-90 32-120 54 80 10 190-10 260-42 50-24 75-58 60-98Z"/>
+        <path class="spiss" d="M130 318c-40 22-90 32-120 54 60 6 120 0 172-14-30-8-46-22-52-40Z"/>
+        <path class="nebb" d="M461 114c32-2 64 10 78 28-4 16-14 18-24 12-18-4-36-4-51-4 2-12 1-24-3-36Z"/>
+        <circle class="oye" cx="420" cy="122" r="9"/>
+        <path class="bryn" d="m400 100 36 10"/>
+        <path class="zen" d="M500 150h84v24l-48 50h50v28h-90v-24l48-50h-44Z"/>
+      </symbol>
+    </defs>
+  </svg>
+  <svg class="maake" role="img" aria-label="En måke som har stjålet en Z"><use href="#maake"/></svg>
+  <div class="ill-tekst">
+    <h2 id="il-h">Samme måke, tegnet på tre måter</h2>
+    <p>Streken bestemmer om tyven virker sjarmerende, frekk eller farlig.</p>
+    <div class="stiler" role="group" aria-label="Velg tegnestil">
+      <button type="button" data-stil="strek" aria-pressed="false"><svg aria-hidden="true"><use href="#maake"/></svg>Strek</button>
+      <button type="button" data-stil="flate" aria-pressed="true"><svg aria-hidden="true"><use href="#maake"/></svg>Flate</button>
+      <button type="button" data-stil="raster" aria-pressed="false"><svg aria-hidden="true"><use href="#maake"/></svg>Raster</button>
+    </div>
+  </div>
+</section>
+
+<section class="designdel" id="design" aria-labelledby="de-h">
+  <div class="design-tekst">
+    <h2 id="de-h">God design tåler avstand</h2>
+    <p>To plakater for den samme oppdiktede konserten. Gå bakover og se hvilken du fortsatt kan lese.</p>
+    <div class="avstand" role="group" aria-label="Avstand til plakatene">
+      <button type="button" data-m="2" aria-pressed="true">2 meter</button><button type="button" data-m="6" aria-pressed="false">6 meter</button><button type="button" data-m="15" aria-pressed="false">15 meter</button>
+    </div>
+  </div>
+  <div class="vegg" id="vegg">
+    <div class="ramme1"><div class="ark rot" role="img" aria-label="Rotete plakat med mye liten tekst">
+      <b>Velkommen til stor konsert!!</b><i>Vi har gleden av å invitere store og små til en hyggelig musikkveld</i><span class="boks">Ta med deg en venn!</span><em>på torget</em><u>NB! Det begynner lørdag kl. 20, møt gjerne opp litt før</u><span class="boks to">Kafeen er åpen</span><i>Ta med klær etter været. Arrangementet holdes ute. Vi gleder oss til å se akkurat deg!</i></div></div>
+    <div class="ramme1"><div class="ark ren" role="img" aria-label="Enkel plakat: Lørdag 20. Konsert på torget."><b>Lørdag</b><strong>20</strong><span>Konsert på torget</span></div></div>
+  </div>
+</section>
+
+<section class="navndel" aria-labelledby="na-h">
+  <h2 id="na-h">Hva skal byen se?</h2>
+  <div class="tavle" id="tavle" data-farge="oransje"><span id="tavletekst">Åses sykler</span></div>
+  <svg class="publikum" aria-hidden="true"></svg>
+  <div class="navnvalg">
+    <label for="navn">Skriv et navn på skiltet</label>
+    <input id="navn" type="text" maxlength="28" value="Åses sykler" autocomplete="off">
+    <div class="farger" role="group" aria-label="Farger på skiltet">
+      <button type="button" data-farge="oransje" aria-pressed="true">Oransje</button><button type="button" data-farge="svart" aria-pressed="false">Svart</button><button type="button" data-farge="graa" aria-pressed="false">Grå</button><button type="button" data-farge="hvit" aria-pressed="false">Hvit</button>
+    </div>
+  </div>
+</section>
+
+<section class="kontaktdel" id="kontakt" aria-labelledby="ko-h">
+  <div>
+    <h2 id="ko-h">Fortell oss hva som skal bli sett</h2>
+    <p id="kontaktinfo">Kontaktadressen vår kommer her. Du kan skrive et utkast nå og kopiere det til senere. Ingenting blir sendt eller lagret.</p>
+  </div>
+  <form id="skjema">
+    <fieldset><legend>Hva trenger du?</legend>
+      <label><input type="checkbox" value="design"> Design</label>
+      <label><input type="checkbox" value="illustrasjon"> Illustrasjon</label>
+      <label><input type="checkbox" value="tekst"> Tekst</label>
+    </fieldset>
+    <label for="hva">Hva gjelder det?</label>
+    <textarea id="hva" rows="4" placeholder="For eksempel: en plakat til verkstedet mitt"></textarea>
+    <label for="naar">Når trenger du det? (valgfritt)</label>
+    <input id="naar" type="text" autocomplete="off">
+    <button class="knapp" type="submit" id="send">Kopier utkastet</button>
+    <p class="status" id="skjemastatus" role="status"></p>
+  </form>
+</section>
+</main>
+
+<footer><p>C og bli Z, byens minste reklamebyrå</p><a href="#topp">Til toppen</a></footer>
+</body>
+</html>
